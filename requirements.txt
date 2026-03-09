@@ -1,0 +1,5 @@
+openwakeword>=0.6.0
+openai-whisper>=20231117
+pyaudio>=0.2.14
+numpy>=1.24.0
+rich>=13.0.0
